@@ -1,6 +1,23 @@
 [
   {
     "sorteo": {
+      "fecha": "2026-11-28",
+      "blancos": [
+        18,
+        20,
+        21,
+        45,
+        46
+      ],
+      "star_ball": 9,
+      "all_star_bonus": 4,
+      "jackpot_ganado": false,
+      "ganador_estado": null
+    },
+    "fecha_actualizacion": "Sábado, 28 de Noviembre de 2026 - 11:09 PM ET"
+  },
+  {
+    "sorteo": {
       "fecha": "2026-11-25",
       "blancos": [
         4,

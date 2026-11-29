@@ -2,23 +2,23 @@
   "juego": "lottoamerica",
   "nombre": "Lotto America",
   "sorteo": {
-    "fecha": "2026-11-25",
+    "fecha": "2026-11-28",
     "blancos": [
-      4,
-      24,
-      38,
-      43,
+      18,
+      20,
+      21,
+      45,
       46
     ],
-    "star_ball": 7,
-    "all_star_bonus": 3,
+    "star_ball": 9,
+    "all_star_bonus": 4,
     "jackpot_ganado": false,
     "ganador_estado": null
   },
   "proximo_sorteo": {
-    "fecha": "2026-11-28",
-    "premio_estimado": 4030000,
-    "premio_efectivo": 1720000
+    "fecha": "2026-11-30",
+    "premio_estimado": 4110000,
+    "premio_efectivo": 1750000
   },
-  "fecha_actualizacion": "Sábado, 28 de Noviembre de 2026 - 01:00 PM ET"
+  "fecha_actualizacion": "Sábado, 28 de Noviembre de 2026 - 11:09 PM ET"
 }
