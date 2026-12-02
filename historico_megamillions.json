@@ -1,6 +1,21 @@
 [
   {
     "sorteo": {
+      "fecha": "2026-12-01",
+      "blancos": [
+        11,
+        26,
+        29,
+        31,
+        52
+      ],
+      "megaball": 10,
+      "megaplier": null
+    },
+    "fecha_actualizacion": "Miércoles, 2 de Diciembre de 2026 - 08:00 AM ET"
+  },
+  {
+    "sorteo": {
       "fecha": "2026-11-27",
       "blancos": [
         8,
