@@ -1,6 +1,23 @@
 [
   {
     "sorteo": {
+      "fecha": "2026-12-05",
+      "blancos": [
+        6,
+        19,
+        35,
+        40,
+        48
+      ],
+      "star_ball": 10,
+      "all_star_bonus": 3,
+      "jackpot_ganado": false,
+      "ganador_estado": null
+    },
+    "fecha_actualizacion": "Sábado, 5 de Diciembre de 2026 - 11:09 PM ET"
+  },
+  {
+    "sorteo": {
       "fecha": "2026-12-02",
       "blancos": [
         4,
