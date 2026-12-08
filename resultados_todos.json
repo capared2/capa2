@@ -4,23 +4,33 @@
       "juego": "powerball",
       "nombre": "Powerball",
       "sorteo": {
-        "fecha": "2026-12-05",
+        "fecha": "2026-12-07",
         "blancos": [
           3,
-          8,
-          36,
-          38,
-          44
+          6,
+          19,
+          60,
+          69
         ],
-        "powerball": 7,
-        "powerplay": 2
+        "powerball": 19,
+        "powerplay": 3,
+        "doble_jugada": {
+          "blancos": [
+            12,
+            15,
+            33,
+            38,
+            41
+          ],
+          "powerball": 20
+        }
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-07",
+        "fecha": "2026-12-09",
         "premio_estimado": null,
         "premio_efectivo": null
       },
-      "fecha_actualizacion": "Lunes, 7 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 08:00 AM ET"
     },
     "megamillions": {
       "juego": "megamillions",
@@ -42,7 +52,7 @@
         "premio_estimado": 781000000,
         "premio_efectivo": 328000000
       },
-      "fecha_actualizacion": "Lunes, 7 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 08:00 AM ET"
     },
     "lottoamerica": {
       "juego": "lottoamerica",
@@ -66,7 +76,7 @@
         "premio_estimado": 4910000,
         "premio_efectivo": 2060000
       },
-      "fecha_actualizacion": "Lunes, 7 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 08:00 AM ET"
     },
     "2by2": {
       "juego": "2by2",
@@ -90,7 +100,7 @@
         "premio_efectivo": null,
         "premio_descripcion": "Premio mayor: $22,000"
       },
-      "fecha_actualizacion": "Lunes, 7 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 08:00 AM ET"
     },
     "cash4life": {
       "juego": "cash4life",
@@ -112,8 +122,8 @@
         "premio_efectivo": null,
         "premio_descripcion": "$1,000 al día de por vida"
       },
-      "fecha_actualizacion": "Lunes, 7 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 08:00 AM ET"
     }
   },
-  "fecha_actualizacion": "Lunes, 7 de Diciembre de 2026 - 11:45 PM ET"
+  "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 08:00 AM ET"
 }

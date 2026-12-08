@@ -2,21 +2,31 @@
   "juego": "powerball",
   "nombre": "Powerball",
   "sorteo": {
-    "fecha": "2026-12-05",
+    "fecha": "2026-12-07",
     "blancos": [
       3,
-      8,
-      36,
-      38,
-      44
+      6,
+      19,
+      60,
+      69
     ],
-    "powerball": 7,
-    "powerplay": 2
+    "powerball": 19,
+    "powerplay": 3,
+    "doble_jugada": {
+      "blancos": [
+        12,
+        15,
+        33,
+        38,
+        41
+      ],
+      "powerball": 20
+    }
   },
   "proximo_sorteo": {
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-09",
     "premio_estimado": null,
     "premio_efectivo": null
   },
-  "fecha_actualizacion": "Lunes, 7 de Diciembre de 2026 - 11:45 PM ET"
+  "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 08:00 AM ET"
 }

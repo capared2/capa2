@@ -1,6 +1,31 @@
 [
   {
     "sorteo": {
+      "fecha": "2026-12-07",
+      "blancos": [
+        3,
+        6,
+        19,
+        60,
+        69
+      ],
+      "powerball": 19,
+      "powerplay": 3,
+      "doble_jugada": {
+        "blancos": [
+          12,
+          15,
+          33,
+          38,
+          41
+        ],
+        "powerball": 20
+      }
+    },
+    "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 08:00 AM ET"
+  },
+  {
+    "sorteo": {
       "fecha": "2026-12-05",
       "blancos": [
         3,
