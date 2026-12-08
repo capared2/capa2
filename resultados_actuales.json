@@ -11,22 +11,12 @@
       44
     ],
     "powerball": 7,
-    "powerplay": 2,
-    "doble_jugada": {
-      "blancos": [
-        5,
-        14,
-        31,
-        33,
-        50
-      ],
-      "powerball": 24
-    }
+    "powerplay": 2
   },
   "proximo_sorteo": {
     "fecha": "2026-12-07",
     "premio_estimado": null,
     "premio_efectivo": null
   },
-  "fecha_actualizacion": "Lunes, 7 de Diciembre de 2026 - 11:09 PM ET"
+  "fecha_actualizacion": "Lunes, 7 de Diciembre de 2026 - 11:45 PM ET"
 }
