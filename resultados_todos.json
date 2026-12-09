@@ -14,6 +14,8 @@
         ],
         "powerball": 19,
         "powerplay": 3,
+        "jackpot_ganado": false,
+        "ganador_estado": null,
         "doble_jugada": {
           "blancos": [
             12,
@@ -27,32 +29,32 @@
       },
       "proximo_sorteo": {
         "fecha": "2026-12-09",
-        "premio_estimado": null,
-        "premio_efectivo": null
+        "premio_estimado": 126000000,
+        "premio_efectivo": 53000000
       },
-      "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 01:01 PM ET"
+      "fecha_actualizacion": "Miércoles, 9 de Diciembre de 2026 - 08:00 AM ET"
     },
     "megamillions": {
       "juego": "megamillions",
       "nombre": "Mega Millions",
       "sorteo": {
-        "fecha": "2026-12-04",
+        "fecha": "2026-12-08",
         "blancos": [
-          10,
-          17,
-          23,
-          33,
-          49
+          29,
+          32,
+          42,
+          45,
+          57
         ],
-        "megaball": 13,
+        "megaball": 15,
         "megaplier": null
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-08",
-        "premio_estimado": 781000000,
-        "premio_efectivo": 328000000
+        "fecha": "2026-12-11",
+        "premio_estimado": 50000000,
+        "premio_efectivo": 20900000
       },
-      "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 01:01 PM ET"
+      "fecha_actualizacion": "Miércoles, 9 de Diciembre de 2026 - 08:00 AM ET"
     },
     "lottoamerica": {
       "juego": "lottoamerica",
@@ -76,31 +78,31 @@
         "premio_estimado": 4910000,
         "premio_efectivo": 2060000
       },
-      "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 01:01 PM ET"
+      "fecha_actualizacion": "Miércoles, 9 de Diciembre de 2026 - 08:00 AM ET"
     },
     "2by2": {
       "juego": "2by2",
       "nombre": "2by2",
       "sorteo": {
-        "fecha": "2026-12-07",
+        "fecha": "2026-12-08",
         "blancos": [
-          7,
+          3,
           23
         ],
         "rojos": [
-          4,
-          20
+          9,
+          14
         ],
-        "jackpot_ganado": true,
-        "ganador_estado": "ND"
+        "jackpot_ganado": false,
+        "ganador_estado": null
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-08",
+        "fecha": "2026-12-09",
         "premio_estimado": 22000,
         "premio_efectivo": null,
         "premio_descripcion": "Premio mayor: $22,000"
       },
-      "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 01:01 PM ET"
+      "fecha_actualizacion": "Miércoles, 9 de Diciembre de 2026 - 08:00 AM ET"
     },
     "cash4life": {
       "juego": "cash4life",
@@ -122,8 +124,8 @@
         "premio_efectivo": null,
         "premio_descripcion": "$1,000 al día de por vida"
       },
-      "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 01:01 PM ET"
+      "fecha_actualizacion": "Miércoles, 9 de Diciembre de 2026 - 08:00 AM ET"
     }
   },
-  "fecha_actualizacion": "Martes, 8 de Diciembre de 2026 - 01:01 PM ET"
+  "fecha_actualizacion": "Miércoles, 9 de Diciembre de 2026 - 08:00 AM ET"
 }
