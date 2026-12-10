@@ -1,6 +1,22 @@
 [
   {
     "sorteo": {
+      "fecha": "2026-12-09",
+      "blancos": [
+        6,
+        8
+      ],
+      "rojos": [
+        5,
+        23
+      ],
+      "jackpot_ganado": true,
+      "ganador_estado": "WY"
+    },
+    "fecha_actualizacion": "Miércoles, 9 de Diciembre de 2026 - 11:09 PM ET"
+  },
+  {
+    "sorteo": {
       "fecha": "2026-12-08",
       "blancos": [
         3,
