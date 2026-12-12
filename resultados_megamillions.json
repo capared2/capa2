@@ -2,21 +2,21 @@
   "juego": "megamillions",
   "nombre": "Mega Millions",
   "sorteo": {
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-11",
     "blancos": [
-      29,
-      32,
-      42,
-      45,
-      57
+      10,
+      19,
+      33,
+      40,
+      41
     ],
-    "megaball": 15,
+    "megaball": 1,
     "megaplier": null
   },
   "proximo_sorteo": {
-    "fecha": "2026-12-11",
-    "premio_estimado": 50000000,
-    "premio_efectivo": 20900000
+    "fecha": "2026-12-15",
+    "premio_estimado": 60000000,
+    "premio_efectivo": 25400000
   },
-  "fecha_actualizacion": "Viernes, 11 de Diciembre de 2026 - 04:40 PM ET"
+  "fecha_actualizacion": "Sábado, 12 de Diciembre de 2026 - 08:00 AM ET"
 }
