@@ -12,8 +12,6 @@
     ],
     "powerball": 11,
     "powerplay": 2,
-    "jackpot_ganado": false,
-    "ganador_estado": null,
     "doble_jugada": {
       "blancos": [
         32,
@@ -27,8 +25,8 @@
   },
   "proximo_sorteo": {
     "fecha": "2026-12-16",
-    "premio_estimado": 43000000,
-    "premio_efectivo": 18400000
+    "premio_estimado": null,
+    "premio_efectivo": null
   },
-  "fecha_actualizacion": "Martes, 15 de Diciembre de 2026 - 07:54 PM ET"
+  "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 08:00 AM ET"
 }
