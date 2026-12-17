@@ -4,23 +4,35 @@
       "juego": "powerball",
       "nombre": "Powerball",
       "sorteo": {
-        "fecha": "2026-12-14",
+        "fecha": "2026-12-16",
         "blancos": [
           1,
-          2,
-          49,
-          55,
-          56
+          12,
+          15,
+          28,
+          67
         ],
-        "powerball": 11,
-        "powerplay": 2
+        "powerball": 16,
+        "powerplay": 2,
+        "jackpot_ganado": false,
+        "ganador_estado": null,
+        "doble_jugada": {
+          "blancos": [
+            22,
+            26,
+            31,
+            36,
+            50
+          ],
+          "powerball": 4
+        }
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-16",
-        "premio_estimado": null,
-        "premio_efectivo": null
+        "fecha": "2026-12-19",
+        "premio_estimado": 60000000,
+        "premio_efectivo": 25700000
       },
-      "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Jueves, 17 de Diciembre de 2026 - 06:25 AM ET"
     },
     "megamillions": {
       "juego": "megamillions",
@@ -42,7 +54,7 @@
         "premio_estimado": 70000000,
         "premio_efectivo": 29600000
       },
-      "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Jueves, 17 de Diciembre de 2026 - 06:25 AM ET"
     },
     "lottoamerica": {
       "juego": "lottoamerica",
@@ -66,7 +78,7 @@
         "premio_estimado": 5640000,
         "premio_efectivo": 2410000
       },
-      "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Jueves, 17 de Diciembre de 2026 - 06:25 AM ET"
     },
     "2by2": {
       "juego": "2by2",
@@ -90,7 +102,7 @@
         "premio_efectivo": null,
         "premio_descripcion": "Premio mayor: $22,000"
       },
-      "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Jueves, 17 de Diciembre de 2026 - 06:25 AM ET"
     },
     "cash4life": {
       "juego": "cash4life",
@@ -112,8 +124,8 @@
         "premio_efectivo": null,
         "premio_descripcion": "$1,000 al día de por vida"
       },
-      "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Jueves, 17 de Diciembre de 2026 - 06:25 AM ET"
     }
   },
-  "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 11:45 PM ET"
+  "fecha_actualizacion": "Jueves, 17 de Diciembre de 2026 - 06:25 AM ET"
 }
