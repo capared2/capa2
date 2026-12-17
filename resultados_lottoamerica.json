@@ -2,13 +2,13 @@
   "juego": "lottoamerica",
   "nombre": "Lotto America",
   "sorteo": {
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-16",
     "blancos": [
-      16,
-      29,
-      46,
-      47,
-      52
+      14,
+      15,
+      25,
+      33,
+      39
     ],
     "star_ball": 5,
     "all_star_bonus": 2,
@@ -20,5 +20,5 @@
     "premio_estimado": 5410000,
     "premio_efectivo": 2310000
   },
-  "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 01:01 PM ET"
+  "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 11:09 PM ET"
 }

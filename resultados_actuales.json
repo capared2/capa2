@@ -11,22 +11,12 @@
       56
     ],
     "powerball": 11,
-    "powerplay": 2,
-    "doble_jugada": {
-      "blancos": [
-        32,
-        33,
-        44,
-        59,
-        67
-      ],
-      "powerball": 17
-    }
+    "powerplay": 2
   },
   "proximo_sorteo": {
     "fecha": "2026-12-16",
     "premio_estimado": null,
     "premio_efectivo": null
   },
-  "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 01:00 PM ET"
+  "fecha_actualizacion": "Miércoles, 16 de Diciembre de 2026 - 11:09 PM ET"
 }
