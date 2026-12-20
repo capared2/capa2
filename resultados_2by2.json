@@ -2,23 +2,23 @@
   "juego": "2by2",
   "nombre": "2by2",
   "sorteo": {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "blancos": [
-      18,
-      19
+      3,
+      18
     ],
     "rojos": [
-      2,
-      14
+      4,
+      25
     ],
-    "jackpot_ganado": false,
-    "ganador_estado": null
+    "jackpot_ganado": true,
+    "ganador_estado": "KS"
   },
   "proximo_sorteo": {
-    "fecha": "2026-12-19",
+    "fecha": "2026-12-20",
     "premio_estimado": 22000,
     "premio_efectivo": null,
     "premio_descripcion": "Premio mayor: $22,000"
   },
-  "fecha_actualizacion": "Sábado, 19 de Diciembre de 2026 - 01:00 PM ET"
+  "fecha_actualizacion": "Sábado, 19 de Diciembre de 2026 - 11:09 PM ET"
 }

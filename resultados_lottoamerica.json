@@ -2,23 +2,23 @@
   "juego": "lottoamerica",
   "nombre": "Lotto America",
   "sorteo": {
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-19",
     "blancos": [
-      14,
-      15,
-      25,
-      33,
-      39
+      8,
+      18,
+      27,
+      42,
+      50
     ],
-    "star_ball": 5,
-    "all_star_bonus": 2,
+    "star_ball": 1,
+    "all_star_bonus": 5,
     "jackpot_ganado": false,
     "ganador_estado": null
   },
   "proximo_sorteo": {
-    "fecha": "2026-12-19",
-    "premio_estimado": 5640000,
-    "premio_efectivo": 2380000
+    "fecha": "2026-12-21",
+    "premio_estimado": 5870000,
+    "premio_efectivo": 2470000
   },
-  "fecha_actualizacion": "Sábado, 19 de Diciembre de 2026 - 01:00 PM ET"
+  "fecha_actualizacion": "Sábado, 19 de Diciembre de 2026 - 11:09 PM ET"
 }

@@ -1,6 +1,22 @@
 [
   {
     "sorteo": {
+      "fecha": "2026-12-19",
+      "blancos": [
+        3,
+        18
+      ],
+      "rojos": [
+        4,
+        25
+      ],
+      "jackpot_ganado": true,
+      "ganador_estado": "KS"
+    },
+    "fecha_actualizacion": "Sábado, 19 de Diciembre de 2026 - 11:09 PM ET"
+  },
+  {
+    "sorteo": {
       "fecha": "2026-12-18",
       "blancos": [
         18,
