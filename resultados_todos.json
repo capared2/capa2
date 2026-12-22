@@ -4,23 +4,33 @@
       "juego": "powerball",
       "nombre": "Powerball",
       "sorteo": {
-        "fecha": "2026-12-19",
+        "fecha": "2026-12-21",
         "blancos": [
+          3,
           6,
-          50,
-          54,
-          58,
-          66
+          10,
+          28,
+          52
         ],
-        "powerball": 25,
-        "powerplay": 2
+        "powerball": 8,
+        "powerplay": 10,
+        "doble_jugada": {
+          "blancos": [
+            12,
+            26,
+            32,
+            48,
+            55
+          ],
+          "powerball": 15
+        }
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-21",
+        "fecha": "2026-12-23",
         "premio_estimado": null,
         "premio_efectivo": null
       },
-      "fecha_actualizacion": "Lunes, 21 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Martes, 22 de Diciembre de 2026 - 07:22 AM ET"
     },
     "megamillions": {
       "juego": "megamillions",
@@ -42,7 +52,7 @@
         "premio_estimado": 80000000,
         "premio_efectivo": 33500000
       },
-      "fecha_actualizacion": "Lunes, 21 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Martes, 22 de Diciembre de 2026 - 07:22 AM ET"
     },
     "lottoamerica": {
       "juego": "lottoamerica",
@@ -66,7 +76,7 @@
         "premio_estimado": 6050000,
         "premio_efectivo": 2550000
       },
-      "fecha_actualizacion": "Lunes, 21 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Martes, 22 de Diciembre de 2026 - 07:22 AM ET"
     },
     "2by2": {
       "juego": "2by2",
@@ -90,7 +100,7 @@
         "premio_efectivo": null,
         "premio_descripcion": "Premio mayor: $22,000"
       },
-      "fecha_actualizacion": "Lunes, 21 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Martes, 22 de Diciembre de 2026 - 07:22 AM ET"
     },
     "cash4life": {
       "juego": "cash4life",
@@ -112,8 +122,8 @@
         "premio_efectivo": null,
         "premio_descripcion": "$1,000 al día de por vida"
       },
-      "fecha_actualizacion": "Lunes, 21 de Diciembre de 2026 - 11:45 PM ET"
+      "fecha_actualizacion": "Martes, 22 de Diciembre de 2026 - 07:22 AM ET"
     }
   },
-  "fecha_actualizacion": "Lunes, 21 de Diciembre de 2026 - 11:45 PM ET"
+  "fecha_actualizacion": "Martes, 22 de Diciembre de 2026 - 07:22 AM ET"
 }
