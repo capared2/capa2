@@ -1,6 +1,33 @@
 [
   {
     "sorteo": {
+      "fecha": "2026-12-23",
+      "blancos": [
+        31,
+        41,
+        46,
+        55,
+        64
+      ],
+      "powerball": 19,
+      "powerplay": 2,
+      "jackpot_ganado": false,
+      "ganador_estado": null,
+      "doble_jugada": {
+        "blancos": [
+          12,
+          26,
+          32,
+          48,
+          55
+        ],
+        "powerball": 15
+      }
+    },
+    "fecha_actualizacion": "Miércoles, 23 de Diciembre de 2026 - 11:09 PM ET"
+  },
+  {
+    "sorteo": {
       "fecha": "2026-12-21",
       "blancos": [
         3,
