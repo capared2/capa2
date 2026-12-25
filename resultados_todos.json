@@ -14,6 +14,8 @@
         ],
         "powerball": 19,
         "powerplay": 2,
+        "jackpot_ganado": false,
+        "ganador_estado": null,
         "doble_jugada": {
           "blancos": [
             18,
@@ -27,10 +29,10 @@
       },
       "proximo_sorteo": {
         "fecha": "2026-12-26",
-        "premio_estimado": null,
-        "premio_efectivo": null
+        "premio_estimado": 113000000,
+        "premio_efectivo": 47500000
       },
-      "fecha_actualizacion": "Jueves, 24 de Diciembre de 2026 - 01:00 PM ET"
+      "fecha_actualizacion": "Viernes, 25 de Diciembre de 2026 - 06:55 AM ET"
     },
     "megamillions": {
       "juego": "megamillions",
@@ -52,7 +54,7 @@
         "premio_estimado": 90000000,
         "premio_efectivo": 37700000
       },
-      "fecha_actualizacion": "Jueves, 24 de Diciembre de 2026 - 01:00 PM ET"
+      "fecha_actualizacion": "Viernes, 25 de Diciembre de 2026 - 06:55 AM ET"
     },
     "lottoamerica": {
       "juego": "lottoamerica",
@@ -82,25 +84,25 @@
       "juego": "2by2",
       "nombre": "2by2",
       "sorteo": {
-        "fecha": "2026-12-23",
+        "fecha": "2026-12-24",
         "blancos": [
-          1,
-          25
+          20,
+          21
         ],
         "rojos": [
-          6,
-          9
+          9,
+          16
         ],
         "jackpot_ganado": false,
         "ganador_estado": null
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "premio_estimado": 22000,
         "premio_efectivo": null,
         "premio_descripcion": "Premio mayor: $22,000"
       },
-      "fecha_actualizacion": "Jueves, 24 de Diciembre de 2026 - 01:00 PM ET"
+      "fecha_actualizacion": "Viernes, 25 de Diciembre de 2026 - 06:55 AM ET"
     },
     "cash4life": {
       "juego": "cash4life",
@@ -122,8 +124,8 @@
         "premio_efectivo": null,
         "premio_descripcion": "$1,000 al día de por vida"
       },
-      "fecha_actualizacion": "Jueves, 24 de Diciembre de 2026 - 01:00 PM ET"
+      "fecha_actualizacion": "Viernes, 25 de Diciembre de 2026 - 06:55 AM ET"
     }
   },
-  "fecha_actualizacion": "Jueves, 24 de Diciembre de 2026 - 01:00 PM ET"
+  "fecha_actualizacion": "Viernes, 25 de Diciembre de 2026 - 06:55 AM ET"
 }
