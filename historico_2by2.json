@@ -1,6 +1,22 @@
 [
   {
     "sorteo": {
+      "fecha": "2026-12-29",
+      "blancos": [
+        21,
+        26
+      ],
+      "rojos": [
+        18,
+        23
+      ],
+      "jackpot_ganado": false,
+      "ganador_estado": null
+    },
+    "fecha_actualizacion": "Miércoles, 30 de Diciembre de 2026 - 07:31 AM ET"
+  },
+  {
+    "sorteo": {
       "fecha": "2026-12-28",
       "blancos": [
         20,
