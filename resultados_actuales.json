@@ -12,8 +12,6 @@
     ],
     "powerball": 10,
     "powerplay": 3,
-    "jackpot_ganado": false,
-    "ganador_estado": null,
     "doble_jugada": {
       "blancos": [
         5,
@@ -27,8 +25,8 @@
   },
   "proximo_sorteo": {
     "fecha": "2027-01-02",
-    "premio_estimado": 165000000,
-    "premio_efectivo": 69300000
+    "premio_estimado": null,
+    "premio_efectivo": null
   },
-  "fecha_actualizacion": "Jueves, 31 de Diciembre de 2026 - 07:51 AM ET"
+  "fecha_actualizacion": "Jueves, 31 de Diciembre de 2026 - 08:00 AM ET"
 }
