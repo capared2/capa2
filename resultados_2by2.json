@@ -2,23 +2,23 @@
   "juego": "2by2",
   "nombre": "2by2",
   "sorteo": {
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-01",
     "blancos": [
-      9,
-      16
+      11,
+      12
     ],
     "rojos": [
-      24,
-      25
+      7,
+      16
     ],
     "jackpot_ganado": false,
     "ganador_estado": null
   },
   "proximo_sorteo": {
-    "fecha": "2027-01-01",
+    "fecha": "2027-01-02",
     "premio_estimado": 22000,
     "premio_efectivo": null,
     "premio_descripcion": "Premio mayor: $22,000"
   },
-  "fecha_actualizacion": "Viernes, 1 de Enero de 2027 - 01:00 PM ET"
+  "fecha_actualizacion": "Sábado, 2 de Enero de 2027 - 06:56 AM ET"
 }

@@ -32,29 +32,29 @@
         "premio_estimado": 165000000,
         "premio_efectivo": 68400000
       },
-      "fecha_actualizacion": "Viernes, 1 de Enero de 2027 - 01:00 PM ET"
+      "fecha_actualizacion": "Sábado, 2 de Enero de 2027 - 06:56 AM ET"
     },
     "megamillions": {
       "juego": "megamillions",
       "nombre": "Mega Millions",
       "sorteo": {
-        "fecha": "2026-12-29",
+        "fecha": "2027-01-01",
         "blancos": [
-          2,
-          8,
-          28,
-          52,
-          55
+          15,
+          17,
+          21,
+          41,
+          69
         ],
-        "megaball": 5,
+        "megaball": 4,
         "megaplier": null
       },
       "proximo_sorteo": {
-        "fecha": "2027-01-01",
-        "premio_estimado": 110000000,
-        "premio_efectivo": 45300000
+        "fecha": "2027-01-05",
+        "premio_estimado": 125000000,
+        "premio_efectivo": 50500000
       },
-      "fecha_actualizacion": "Viernes, 1 de Enero de 2027 - 01:00 PM ET"
+      "fecha_actualizacion": "Sábado, 2 de Enero de 2027 - 06:56 AM ET"
     },
     "lottoamerica": {
       "juego": "lottoamerica",
@@ -78,31 +78,31 @@
         "premio_estimado": 6890000,
         "premio_efectivo": 2850000
       },
-      "fecha_actualizacion": "Viernes, 1 de Enero de 2027 - 01:00 PM ET"
+      "fecha_actualizacion": "Sábado, 2 de Enero de 2027 - 06:56 AM ET"
     },
     "2by2": {
       "juego": "2by2",
       "nombre": "2by2",
       "sorteo": {
-        "fecha": "2026-12-31",
+        "fecha": "2027-01-01",
         "blancos": [
-          9,
-          16
+          11,
+          12
         ],
         "rojos": [
-          24,
-          25
+          7,
+          16
         ],
         "jackpot_ganado": false,
         "ganador_estado": null
       },
       "proximo_sorteo": {
-        "fecha": "2027-01-01",
+        "fecha": "2027-01-02",
         "premio_estimado": 22000,
         "premio_efectivo": null,
         "premio_descripcion": "Premio mayor: $22,000"
       },
-      "fecha_actualizacion": "Viernes, 1 de Enero de 2027 - 01:00 PM ET"
+      "fecha_actualizacion": "Sábado, 2 de Enero de 2027 - 06:56 AM ET"
     },
     "cash4life": {
       "juego": "cash4life",
@@ -124,8 +124,8 @@
         "premio_efectivo": null,
         "premio_descripcion": "$1,000 al día de por vida"
       },
-      "fecha_actualizacion": "Viernes, 1 de Enero de 2027 - 01:00 PM ET"
+      "fecha_actualizacion": "Sábado, 2 de Enero de 2027 - 06:56 AM ET"
     }
   },
-  "fecha_actualizacion": "Viernes, 1 de Enero de 2027 - 01:00 PM ET"
+  "fecha_actualizacion": "Sábado, 2 de Enero de 2027 - 06:56 AM ET"
 }
